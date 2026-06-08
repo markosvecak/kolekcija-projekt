@@ -1,0 +1,62 @@
+[
+    {
+        "korisnik_id": "1780925272270",
+        "izvodjac": "Novi Fosili",
+        "album": "Poslije svega",
+        "zanr": "Pop",
+        "godina": 1983,
+        "izdavac": "Jugoton",
+        "stanje": "Very Good",
+        "tip_medija": "LP",
+        "vrijednost": 20,
+        "napomena": ""
+    },
+    {
+        "korisnik_id": "1780925272270",
+        "izvodjac": "Marko Perković Thompson",
+        "album": "E, moj narode",
+        "zanr": "Rock, Pop",
+        "godina": 2002,
+        "izdavac": "Croatia Records",
+        "stanje": "Mint",
+        "tip_medija": "LP",
+        "vrijednost": 30,
+        "napomena": "Jako dobar album"
+    },
+    {
+        "korisnik_id": "1780925272270",
+        "izvodjac": "The Beatles",
+        "album": "Abbey Road",
+        "zanr": "Rock",
+        "godina": 1969,
+        "izdavac": "Jugoton",
+        "stanje": "Good",
+        "tip_medija": "LP",
+        "vrijednost": 15,
+        "napomena": ""
+    },
+    {
+        "korisnik_id": "1780925687468",
+        "izvodjac": "Giuliano",
+        "album": "The Best Of Collection",
+        "zanr": "Pop",
+        "godina": 2014,
+        "izdavac": "Croatia Records",
+        "stanje": "Mint",
+        "tip_medija": "CD",
+        "vrijednost": 6.5,
+        "napomena": ""
+    },
+    {
+        "korisnik_id": "1780925272270",
+        "izvodjac": "Abba",
+        "album": "The Visitors",
+        "zanr": "Pop",
+        "godina": null,
+        "izdavac": "RTB PGP",
+        "stanje": "Good",
+        "tip_medija": "LP",
+        "vrijednost": null,
+        "napomena": ""
+    }
+]
